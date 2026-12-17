@@ -1,0 +1,71 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبة مصفوفة المخاطر 5×5 – الاحتمالية × الشدة</title><meta name="description" content="حاسبة مصفوفة مخاطر 5×5 مجانية. اختر الاحتمالية والشدة لتحصل على درجة المخاطرة ومستواها قبل الضوابط وبعدها."><link rel="canonical" href="https://mrzras1.github.io/ar/tools/risk-matrix.html"><link rel="alternate" hreflang="ar" href="https://mrzras1.github.io/ar/tools/risk-matrix.html"><link rel="alternate" hreflang="en" href="https://mrzras1.github.io/tools/risk-matrix.html"><link rel="alternate" hreflang="x-default" href="https://mrzras1.github.io/tools/risk-matrix.html">
+<meta property="og:title" content="حاسبة مصفوفة المخاطر 5×5 – الاحتمالية × الشدة"><meta property="og:description" content="حاسبة مصفوفة مخاطر 5×5 مجانية. اختر الاحتمالية والشدة لتحصل على درجة المخاطرة ومستواها قبل الضوابط وبعدها."><meta property="og:type" content="website"><meta property="og:url" content="https://mrzras1.github.io/ar/tools/risk-matrix.html">
+<style>
+:root{--navy:#0f2742;--amber:#f5a623;--ink:#1b2430;--bg:#f7f8fa;--card:#fff;--line:#e3e7ee}
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:#0b5cad}.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);color:#fff}header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+header a{color:#fff;text-decoration:none}.logo{font-weight:800;font-size:22px;letter-spacing:.5px}.logo b{color:var(--amber)}
+nav a{margin-left:20px;font-size:15px;opacity:.9}
+.hero{background:linear-gradient(135deg,var(--navy),#1d4a7a);color:#fff;padding:64px 0}
+.hero h1{font-size:40px;line-height:1.15;margin:0 0 14px}.hero p{font-size:19px;max-width:640px;opacity:.92}
+.btn{display:inline-block;background:var(--amber);color:#1b1300;font-weight:700;padding:13px 24px;border-radius:8px;text-decoration:none;border:0;cursor:pointer;font-size:17px}
+.btn.alt{background:transparent;color:#fff;border:2px solid #fff;margin-left:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;margin:36px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#dde3ec}.card div{padding:16px;display:flex;flex-direction:column;flex:1}
+.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0 0 12px;font-size:15px;color:#4a5565;flex:1}.price{font-weight:800}
+h2{font-size:26px;margin:40px 0 12px}section{padding:8px 0}
+.prod{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:start;margin:36px 0}
+.prod img{width:100%;border-radius:12px;border:1px solid var(--line)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin:20px 0}
+li{margin:6px 0}details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:10px 0}summary{cursor:pointer;font-weight:600}
+.free{background:#fff8e8;border:1px solid #f1d28a}.note{font-size:14px;color:#566;margin-top:24px}
+footer{background:var(--navy);color:#cbd5e1;padding:32px 0;margin-top:56px;font-size:14px}footer a{color:#fff}
+@media(max-width:760px){.prod{grid-template-columns:1fr}.hero h1{font-size:30px}nav{display:none}}
+
+[dir=rtl] nav a{margin-left:0;margin-right:20px}[dir=rtl] .btn.alt{margin-left:0;margin-right:10px}
+.lang{border:1px solid rgba(255,255,255,.5);border-radius:6px;padding:3px 10px;font-size:14px}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة مصفوفة المخاطر 5×5", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": "ar"}</script></head><body>
+<header><div class="wrap"><a class="logo" href="/ar/">MOH<b>Tec</b></a><nav><a href="/ar/toolbox-talks-pdf.html">أحاديث السلامة</a><a href="/ar/lockout-tagout-loto-kit.html">عزل الطاقة LOTO</a><a href="/ar/heat-stress-management-plan.html">الإجهاد الحراري</a><a href="/ar/site-safety-starter-bundle.html">الباقة</a><a href="/ar/tools/index.html">أدوات مجانية</a></nav><a class="lang" href="/tools/risk-matrix.html" hreflang="en">English</a></div></header>
+<style>
+.tool{background:#fff;border:1px solid #e3e7ee;border-radius:12px;padding:20px;margin:20px 0}
+.tool label{display:block;font-weight:600;margin:12px 0 4px}.tool select,.tool input{width:100%;padding:10px;font-size:16px;border:1px solid #c9d1dc;border-radius:8px;background:#fff}
+.res{margin-top:14px;padding:14px;border-radius:10px;font-size:19px;color:#fff;line-height:1.7}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}@media(max-width:760px){.two{grid-template-columns:1fr}}
+table.mx{border-collapse:collapse;margin-top:12px;width:100%;table-layout:fixed}table.mx td,table.mx th{border:2px solid #fff;text-align:center;padding:8px 0;color:#fff;font-size:15px}table.mx th{color:#334;background:none;font-weight:600}
+</style><div class="wrap"><h1 style="font-size:32px;margin-top:32px">حاسبة مصفوفة المخاطر 5×5</h1><p>اختر الاحتمالية والشدة. المخاطرة = الاحتمالية × الشدة. قارن المخاطرة قبل الضوابط وبعدها.</p>
+<div class="two">
+<div class="tool"><h2 style="margin-top:0">قبل الضوابط</h2><label>الاحتمالية</label><select id="bL"></select><label>الشدة</label><select id="bS"></select><div class="res" id="bR"></div><div id="bG"></div></div>
+<div class="tool"><h2 style="margin-top:0">بعد الضوابط (المتبقية)</h2><label>الاحتمالية</label><select id="aL"></select><label>الشدة</label><select id="aS"></select><div class="res" id="aR"></div><div id="aG"></div></div></div>
+<p class="note">النطاقات: 1-4 منخفضة، 5-9 متوسطة، 10-16 عالية، 17-25 شديدة. مصفوفة 5×5 أسلوب شائع وليست معيارًا دوليًا واحدًا. كيّف الصياغة والنطاقات مع إجراء تقييم المخاطر المعتمد في شركتك.</p></div>
+<script>
+(function(){
+var S={"lik": ["1 – نادر", "2 – غير محتمل", "3 – ممكن", "4 – محتمل", "5 – شبه مؤكد"], "sev": ["1 – ضئيلة (إسعاف أولي)", "2 – طفيفة (علاج طبي)", "3 – متوسطة (إصابة بفقد أيام عمل)", "4 – كبيرة (عجز دائم)", "5 – كارثية (وفاة)"], "lv": ["منخفضة", "متوسطة", "عالية", "شديدة"], "score": "درجة المخاطرة", "level": "مستوى المخاطرة"};
+function lvl(s){return s<=4?0:s<=9?1:s<=16?2:3}
+var colors=['#2e9d4f','#e6c200','#f08a1c','#d9363e'];
+function mk(id){
+  var o='';for(var i=1;i<=5;i++)o+='<option value="'+i+'">'+S.lik[i-1]+'</option>';
+  var p='';for(var j=1;j<=5;j++)p+='<option value="'+j+'">'+S.sev[j-1]+'</option>';
+  document.getElementById(id+'L').innerHTML=o;document.getElementById(id+'S').innerHTML=p;
+  document.getElementById(id+'L').value=3;document.getElementById(id+'S').value=3;
+}
+function grid(id,l,s){
+  var h='<table class="mx"><tr><th></th>';for(var c=1;c<=5;c++)h+='<th>'+c+'</th>';h+='</tr>';
+  for(var r=5;r>=1;r--){h+='<tr><th>'+r+'</th>';for(var c2=1;c2<=5;c2++){var v=r*c2,on=(r==l&&c2==s);
+    h+='<td style="background:'+colors[lvl(v)]+(on?';outline:4px solid #0f2742;outline-offset:-4px;font-weight:800':'')+'">'+v+'</td>';}h+='</tr>';}
+  document.getElementById(id+'G').innerHTML=h+'</table>';
+}
+function calc(id){
+  var l=+document.getElementById(id+'L').value,s=+document.getElementById(id+'S').value,v=l*s,k=lvl(v);
+  var r=document.getElementById(id+'R');r.style.background=colors[k];r.style.color=k==1?'#1b1300':'#fff';
+  r.innerHTML=S.score+': <b>'+v+'</b> &nbsp;|&nbsp; '+S.level+': <b>'+S.lv[k]+'</b>';
+  grid(id,l,s);
+}
+['b','a'].forEach(function(id){mk(id);['L','S'].forEach(function(x){document.getElementById(id+x).addEventListener('change',function(){calc(id)})});calc(id)});
+document.getElementById('aL').value=2;document.getElementById('aS').value=3;calc('a');
+})();
+</script>
+<footer><div class="wrap">MOHTec – حقائب أدوات السلامة والصحة المهنية من مهندس سلامة ممارس. <a href="https://www.linkedin.com/company/145580008" rel="noopener">LinkedIn</a><br>مواد توعوية عامة، ولا تحل محل إجراءات شركتك أو تقييم المخاطر في موقعك أو التصاريح أو الأنظمة المحلية. منتجات رقمية بلا استرجاع، وإذا كان الملف تالفًا تواصل معنا لاستبداله. ملفات المنتجات باللغة الإنجليزية.</div></footer>
+<script src="https://gumroad.com/js/gumroad.js"></script></body></html>
